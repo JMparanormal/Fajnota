@@ -38,39 +38,39 @@ const dailyMenuItems = [
     day: "Pondelok",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) ,
-Karfiolová krémová (7)
-1, Grilovaná bravčová panenka vo vínovo slivkovej omáčke, šťuchané zemiaky 
-2, Kuracie prsia v arašidovej omáčke s ryžou (5,7)
-3, Penne v pesto omáčke s parmezánom (1,3,7)
+Šampiňónová krémová (7)
+1, Kuracie prsia v nivovej omáčke s kukuricou a ryžou (7)
+2, Bravčový steak s volským okom, šťuchané zemiaky (3,7)
+3, Špagety v arrabiata omáčke s parmezánom (1,3,7)
 4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
 5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Hovädzí cheese burger, baby zemiaky (1,3,7,10)`,
+6, Hovädzie líčka na víne, zemiakové pyre (7)`,
     price: "od 6,90 €",
   },
   {
     day: "Utorok",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9)
-Kulajda (7)
-1, Bravčové soté v zemiakovej placke so syrom (1,3,7)
-2, Vyprážaný kurací rezeň plnený sušenou paradajkou a mozzarellou, ryža (1,3,7) 
-3, Granatiersky pochod (1,3,7)
+Držková (9)
+1, Kurací černohorský rezeň so syrom, pečené zemiaky (1,3,7)
+2, Hrachový prívarok s údenou krkovičkou, chlieb (1,3,7,9)
+3, Hubové risotto s parmezánom (7)
 4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
 5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Hovädzí cheese burger, baby zemiaky (1,3,7,10)`,
+6, Hovädzie líčka na víne, zemiakové pyre (7)`,
     price: "od 6,90 €",
   },
   {
     day: "Streda",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) 
-Mrkvovo-pomarančová (7)
-1, Vyprážaný bravčový rezeň, majonézový šalát (1,3,7,10)
-2, Špagety v gorgonzolovej omáčke so slaninkou (1,3,7)
-3, Buritto s grilovaným halloumi syrom, fresh šalá (1,3,7)
+Paradajková so syrom (7,9)
+1, Kurací paprikáš, domáce maslové halušky (1,3,7)
+2, Hovädzie po sečuánsky s ryžou (6,10)
+3, Vyprážaný encián s varenými zemiakmi, tatárska omáčka (1,3,7)
 4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
 5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Hovädzí cheese burger, baby zemiaky (1,3,7,10)`,
+6, Hovädzie líčka na víne, zemiakové pyre (7)`,
     price: "od 6,90 €",
   },
   {
@@ -78,13 +78,13 @@ Mrkvovo-pomarančová (7)
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) 
 Kapustová
-Boršč
-1, Sviečková na smotane, domáca karlovarská knedľa (1,3,7)
-2, Vyprážané vykostené kuracie stehno v corn flakes, zemiakové pyré, uhorkový šalát (1,3,7) 
-3, Hráškové risotto s mozzarellou (7)
+Kapustová (1,9)
+1, Treska v panko strúhanke, zemiakové pyré, tatárska omáčka (1,3,7)
+2, BBQ pečené kura s plnkou, ryža (1,3,7)
+3, Zapekaná cuketa so zeleninou a syrom, varené zemiaky (7)
 4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
 5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Hovädzí cheese burger, baby zemiaky (1,3,7,10)`,
+6, Hovädzie líčka na víne, zemiakové pyre (7)`,
     price: "od 6,90 €",
   },
 
@@ -93,13 +93,14 @@ Boršč
     day: "Piatok",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) 
-Lúsková kyslá (7,9)
-1, Zapekané kuracie prsia so šunkou a syrom, ryža (7)
-2, Bravčové ragú s koreňovou zeleninou, domáca karlovarská knedľa (1,3,7,10)
-3, Vyprážaná cuketa, zemiakové pyré, tatárska omáčka (1,3,7)
+Slepačí vývar (1,3,9)
+Fazuľová na kyslo s údeným mäsom (7,9)
+1, Pečená plnená paprika v paradajkovej omáčke, parená knedľa (1,3,7)
+2, Makarony cheese s bravčovým trhaným a jalapenos (1,3,7)
+3, Ryžový nákyp (3,7)
 4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
 5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Hovädzí cheese burger, baby zemiaky (1,3,7,10)`,
+6, Hovädzie líčka na víne, zemiakové pyre (7)`,
     price: "od 6,90 €",
   },
 ];
