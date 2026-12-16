@@ -77,7 +77,6 @@ Gulášová polievka
     day: "Štvrtok",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) 
-Kapustová
 Šošovicová kyslá (7)
 1, Bravčové čevapčiči, varené zemiaky, domáci ajvar (1,3,7)
 2, BBQ kuracie stehienka so sezamom, jasmínová ryža s hráškom (1,10,11)
@@ -93,7 +92,6 @@ Kapustová
     day: "Piatok",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) 
-Slepačí vývar (1,3,9)
 Brokolicová krémová (7)
 1, Kuracie prsia v parmezánovom cestíčku, zemiakové pyré (1,3,7)
 2, Bratislavské bravčové pliecko, parená knedľa (1,3,7)
