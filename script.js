@@ -38,52 +38,31 @@ const dailyMenuItems = [
     day: "Pondelok",
     title: "Denné menu",
     description: `Slepačí vývar (1,3,9) ,
-Mexická zeleninová 
-1, Kurací gordon bleu, varené zemiaky, tatárska omáčka (1,3,7)
-2, Tagliatelle bolognese s parmezánom (1,3,7)
-3, Šafránové risotto s hráškom a parmezánom (7)
+Paradajková so syrom (7)
+1, Bravčové ragú s koreňovou zeleninou, domáca parená knedľa (1,3,7)
+2, Kuracie red curry s ananásom a ryžou (4,6,11)
+3, Penne v nivovej omáčke s baby špenátom (1,3,7)
 4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
 5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Grilovaný losos s holandskou omáčkou, varené zemiaky (3,4,7)`,
+6, Burger s bravčovým trhaným a cheddarovou omáčkou s jalapenos, pečené zemiaky, BBQ omáčka (1,3,7)`,
     price: "od 6,90 €",
   },
   {
     day: "Utorok",
     title: "Denné menu",
-    description: `Slepačí vývar (1,3,9)
-Mrkvová so zázvorom (7,9)
-1, Panenka na parmezánovom rissote (7)
-2, Kuracie stripsy s coleslaw šalátom, pečené zemiaky s maslom (1,3,7)
-3, Penne v pesto omáčke s parmezánom (1,3,7)
-4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
-5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Grilovaný losos s holandskou omáčkou, varené zemiaky (3,4,7)`,
+    description: `ZATVORENÉ, Tešíme sa na Vás 11. Januára 2027`,
     price: "od 6,90 €",
   },
   {
     day: "Streda",
     title: "Denné menu",
-    description: `Slepačí vývar (1,3,9) 
-Gulášová polievka 
-1, Kuracie soté v zemiakovej placke so syrom (1,3,7)
-2, Hovädzí tokáň, tarhoňa (1,3,7)
-3, Vyprážaný karfiol so zemiakovým pyré a tatarkou (1,3,7)
-4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
-5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Grilovaný losos s holandskou omáčkou, varené zemiaky (3,4,7)`,
+    description: `ZATVORENÉ, Tešíme sa na Vás 11. Januára 2027`,
     price: "od 6,90 €",
   },
   {
     day: "Štvrtok",
     title: "Denné menu",
-    description: `Slepačí vývar (1,3,9) 
-Šošovicová kyslá (7)
-1, Bravčové čevapčiči, varené zemiaky, domáci ajvar (1,3,7)
-2, BBQ kuracie stehienka so sezamom, jasmínová ryža s hráškom (1,10,11)
-3, Špenátové halušky v syrovej omáčke (1,3,7)
-4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
-5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Grilovaný losos s holandskou omáčkou, varené zemiaky (3,4,7)`,
+    description: `ZATVORENÉ, Tešíme sa na Vás 11. Januára 2027`,
     price: "od 6,90 €",
   },
 
@@ -91,14 +70,7 @@ Gulášová polievka
     {
     day: "Piatok",
     title: "Denné menu",
-    description: `Slepačí vývar (1,3,9) 
-Brokolicová krémová (7)
-1, Kuracie prsia v parmezánovom cestíčku, zemiakové pyré (1,3,7)
-2, Bratislavské bravčové pliecko, parená knedľa (1,3,7)
-3, Makové šúľance (3,7)
-4, XXL Kurací rezeň, viedenský zemiakový šalát (1,3,7,9,10)
-5, Vyprážaný syr, pečné zemiaky, domáca tatárska omáčka(1,3,7,10)
-6, Grilovaný losos s holandskou omáčkou, varené zemiaky (3,4,7)`,
+    description: `ZATVORENÉ, Tešíme sa na Vás 11. Januára 2027`,
     price: "od 6,90 €",
   },
 ];
